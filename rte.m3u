@@ -55,6 +55,8 @@ https://www.rte.ie/player/live/1491
 https://www.rte.ie/player/live/1609
 #EXTINF:-1 tvg-id="1385" tvg-name="Ad-Shield, Inc" tvg-logo="" group-title="RTE",Ad-Shield, Inc
 https://www.rte.ie/player/live/1385
+#EXTINF:-1 tvg-id="1678" tvg-name="AD4HEALTH" tvg-logo="" group-title="RTE",AD4HEALTH
+https://www.rte.ie/player/live/1678
 #EXTINF:-1 tvg-id="1205" tvg-name="Adasta Media S.r.l." tvg-logo="" group-title="RTE",Adasta Media S.r.l.
 https://www.rte.ie/player/live/1205
 #EXTINF:-1 tvg-id="738" tvg-name="adbility media GmbH" tvg-logo="" group-title="RTE",adbility media GmbH
@@ -169,6 +171,8 @@ https://www.rte.ie/player/live/1199
 https://www.rte.ie/player/live/1455
 #EXTINF:-1 tvg-id="779" tvg-name="Adtarget Teknoloji A.S." tvg-logo="" group-title="RTE",Adtarget Teknoloji A.S.
 https://www.rte.ie/player/live/779
+#EXTINF:-1 tvg-id="1679" tvg-name="ADTECH LAB d.o.o." tvg-logo="" group-title="RTE",ADTECH LAB d.o.o.
+https://www.rte.ie/player/live/1679
 #EXTINF:-1 tvg-id="410" tvg-name="Adtelligent Inc." tvg-logo="" group-title="RTE",Adtelligent Inc.
 https://www.rte.ie/player/live/410
 #EXTINF:-1 tvg-id="326" tvg-name="ADTIMING TECHNOLOGY PTE. LTD" tvg-logo="" group-title="RTE",ADTIMING TECHNOLOGY PTE. LTD
@@ -433,6 +437,8 @@ https://www.rte.ie/player/live/1572
 https://www.rte.ie/player/live/736
 #EXTINF:-1 tvg-id="1134" tvg-name="Bidmatic Inc" tvg-logo="" group-title="RTE",Bidmatic Inc
 https://www.rte.ie/player/live/1134
+#EXTINF:-1 tvg-id="1671" tvg-name="Bidplay Technologies LTD" tvg-logo="" group-title="RTE",Bidplay Technologies LTD
+https://www.rte.ie/player/live/1671
 #EXTINF:-1 tvg-id="1272" tvg-name="BIDSCUBE SP. Z O.O" tvg-logo="" group-title="RTE",BIDSCUBE SP. Z O.O
 https://www.rte.ie/player/live/1272
 #EXTINF:-1 tvg-id="128" tvg-name="BIDSWITCH GmbH" tvg-logo="" group-title="RTE",BIDSWITCH GmbH
@@ -509,7 +515,7 @@ https://www.rte.ie/player/live/1453
 https://www.rte.ie/player/live/1544
 #EXTINF:-1 tvg-id="1087" tvg-name="CASTOOLA D.O.O." tvg-logo="" group-title="RTE",CASTOOLA D.O.O.
 https://www.rte.ie/player/live/1087
-#EXTINF:-1 tvg-id="315" tvg-name="Celtra Inc." tvg-logo="" group-title="RTE",Celtra Inc.
+#EXTINF:-1 tvg-id="315" tvg-name="Celtra Inc" tvg-logo="" group-title="RTE",Celtra Inc
 https://www.rte.ie/player/live/315
 #EXTINF:-1 tvg-id="1458" tvg-name="Chalice AI Limited" tvg-logo="" group-title="RTE",Chalice AI Limited
 https://www.rte.ie/player/live/1458
@@ -1225,7 +1231,7 @@ https://www.rte.ie/player/live/1126
 https://www.rte.ie/player/live/1509
 #EXTINF:-1 tvg-id="216" tvg-name="Mindlytix SAS" tvg-logo="" group-title="RTE",Mindlytix SAS
 https://www.rte.ie/player/live/216
-#EXTINF:-1 tvg-id="867" tvg-name="Mintegral International Limited" tvg-logo="" group-title="RTE",Mintegral International Limited
+#EXTINF:-1 tvg-id="867" tvg-name="Mintegral" tvg-logo="" group-title="RTE",Mintegral
 https://www.rte.ie/player/live/867
 #EXTINF:-1 tvg-id="101" tvg-name="MiQ Digital Ltd" tvg-logo="" group-title="RTE",MiQ Digital Ltd
 https://www.rte.ie/player/live/101
