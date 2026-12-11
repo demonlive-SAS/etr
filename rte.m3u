@@ -629,7 +629,7 @@ https://www.rte.ie/player/live/1427
 https://www.rte.ie/player/live/1311
 #EXTINF:-1 tvg-id="85" tvg-name="Crimtan Holdings Limited" tvg-logo="" group-title="RTE",Crimtan Holdings Limited
 https://www.rte.ie/player/live/85
-#EXTINF:-1 tvg-id="91" tvg-name="Criteo SA" tvg-logo="" group-title="RTE",Criteo SA
+#EXTINF:-1 tvg-id="91" tvg-name="Criteo" tvg-logo="" group-title="RTE",Criteo
 https://www.rte.ie/player/live/91
 #EXTINF:-1 tvg-id="1026" tvg-name="crossvertise GmbH" tvg-logo="" group-title="RTE",crossvertise GmbH
 https://www.rte.ie/player/live/1026
@@ -955,8 +955,6 @@ https://www.rte.ie/player/live/178
 https://www.rte.ie/player/live/699
 #EXTINF:-1 tvg-id="1201" tvg-name="hyScore.io GmbH" tvg-logo="" group-title="RTE",hyScore.io GmbH
 https://www.rte.ie/player/live/1201
-#EXTINF:-1 tvg-id="1507" tvg-name="ID-X Ltd." tvg-logo="" group-title="RTE",ID-X Ltd.
-https://www.rte.ie/player/live/1507
 #EXTINF:-1 tvg-id="131" tvg-name="ID5 Technology SAS" tvg-logo="" group-title="RTE",ID5 Technology SAS
 https://www.rte.ie/player/live/131
 #EXTINF:-1 tvg-id="1314" tvg-name="Ideal Media US Inc." tvg-logo="" group-title="RTE",Ideal Media US Inc.
@@ -1417,8 +1415,6 @@ https://www.rte.ie/player/live/1227
 https://www.rte.ie/player/live/139
 #EXTINF:-1 tvg-id="361" tvg-name="Permutive Limited" tvg-logo="" group-title="RTE",Permutive Limited
 https://www.rte.ie/player/live/361
-#EXTINF:-1 tvg-id="1508" tvg-name="Persona.ly" tvg-logo="" group-title="RTE",Persona.ly
-https://www.rte.ie/player/live/1508
 #EXTINF:-1 tvg-id="27" tvg-name="Personalised advertising and content profile" tvg-logo="" group-title="RTE",Personalised advertising and content profile
 https://www.rte.ie/player/live/27
 #EXTINF:-1 tvg-id="25" tvg-name="Personalised advertising and content, advertising and content measurement" tvg-logo="" group-title="RTE",Personalised advertising and content, advertising and content measurement
