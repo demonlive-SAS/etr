@@ -629,7 +629,7 @@ https://www.rte.ie/player/live/1427
 https://www.rte.ie/player/live/1311
 #EXTINF:-1 tvg-id="85" tvg-name="Crimtan Holdings Limited" tvg-logo="" group-title="RTE",Crimtan Holdings Limited
 https://www.rte.ie/player/live/85
-#EXTINF:-1 tvg-id="91" tvg-name="Criteo" tvg-logo="" group-title="RTE",Criteo
+#EXTINF:-1 tvg-id="91" tvg-name="Criteo Technology" tvg-logo="" group-title="RTE",Criteo Technology
 https://www.rte.ie/player/live/91
 #EXTINF:-1 tvg-id="1026" tvg-name="crossvertise GmbH" tvg-logo="" group-title="RTE",crossvertise GmbH
 https://www.rte.ie/player/live/1026
@@ -1055,7 +1055,7 @@ https://www.rte.ie/player/live/569
 https://www.rte.ie/player/live/820
 #EXTINF:-1 tvg-id="1214" tvg-name="Kamino Retail" tvg-logo="" group-title="RTE",Kamino Retail
 https://www.rte.ie/player/live/1214
-#EXTINF:-1 tvg-id="972" tvg-name="Kargo Global Inc." tvg-logo="" group-title="RTE",Kargo Global Inc.
+#EXTINF:-1 tvg-id="972" tvg-name="Kargo Global LLC" tvg-logo="" group-title="RTE",Kargo Global LLC
 https://www.rte.ie/player/live/972
 #EXTINF:-1 tvg-id="1425" tvg-name="KC Connekt Media LTD" tvg-logo="" group-title="RTE",KC Connekt Media LTD
 https://www.rte.ie/player/live/1425
@@ -1661,7 +1661,7 @@ https://www.rte.ie/player/live/1440
 https://www.rte.ie/player/live/1083
 #EXTINF:-1 tvg-id="491" tvg-name="SevenData S.p.a." tvg-logo="" group-title="RTE",SevenData S.p.a.
 https://www.rte.ie/player/live/491
-#EXTINF:-1 tvg-id="1393" tvg-name="Sevio Digital Limited" tvg-logo="" group-title="RTE",Sevio Digital Limited
+#EXTINF:-1 tvg-id="1393" tvg-name="Sevio Solutions SRL" tvg-logo="" group-title="RTE",Sevio Solutions SRL
 https://www.rte.ie/player/live/1393
 #EXTINF:-1 tvg-id="621" tvg-name="Seznam.cz, a.s." tvg-logo="" group-title="RTE",Seznam.cz, a.s.
 https://www.rte.ie/player/live/621
