@@ -425,6 +425,8 @@ https://www.rte.ie/player/live/920
 https://www.rte.ie/player/live/1106
 #EXTINF:-1 tvg-id="1312" tvg-name="Better Collective A/S" tvg-logo="" group-title="RTE",Better Collective A/S
 https://www.rte.ie/player/live/1312
+#EXTINF:-1 tvg-id="1682" tvg-name="Bid8 LTD" tvg-logo="" group-title="RTE",Bid8 LTD
+https://www.rte.ie/player/live/1682
 #EXTINF:-1 tvg-id="715" tvg-name="BidBerry SRL" tvg-logo="" group-title="RTE",BidBerry SRL
 https://www.rte.ie/player/live/715
 #EXTINF:-1 tvg-id="1391" tvg-name="Bidease Inc" tvg-logo="" group-title="RTE",Bidease Inc
@@ -437,6 +439,8 @@ https://www.rte.ie/player/live/1572
 https://www.rte.ie/player/live/736
 #EXTINF:-1 tvg-id="1134" tvg-name="Bidmatic Inc" tvg-logo="" group-title="RTE",Bidmatic Inc
 https://www.rte.ie/player/live/1134
+#EXTINF:-1 tvg-id="1681" tvg-name="BIDNEX GLOBAL PTE. LTD." tvg-logo="" group-title="RTE",BIDNEX GLOBAL PTE. LTD.
+https://www.rte.ie/player/live/1681
 #EXTINF:-1 tvg-id="1671" tvg-name="Bidplay Technologies LTD" tvg-logo="" group-title="RTE",Bidplay Technologies LTD
 https://www.rte.ie/player/live/1671
 #EXTINF:-1 tvg-id="1272" tvg-name="BIDSCUBE SP. Z O.O" tvg-logo="" group-title="RTE",BIDSCUBE SP. Z O.O
@@ -515,6 +519,8 @@ https://www.rte.ie/player/live/1453
 https://www.rte.ie/player/live/1544
 #EXTINF:-1 tvg-id="1087" tvg-name="CASTOOLA D.O.O." tvg-logo="" group-title="RTE",CASTOOLA D.O.O.
 https://www.rte.ie/player/live/1087
+#EXTINF:-1 tvg-id="729" tvg-name="Cavai Pte. Ltd." tvg-logo="" group-title="RTE",Cavai Pte. Ltd.
+https://www.rte.ie/player/live/729
 #EXTINF:-1 tvg-id="315" tvg-name="Celtra Inc" tvg-logo="" group-title="RTE",Celtra Inc
 https://www.rte.ie/player/live/315
 #EXTINF:-1 tvg-id="1458" tvg-name="Chalice AI Limited" tvg-logo="" group-title="RTE",Chalice AI Limited
@@ -865,8 +871,6 @@ https://www.rte.ie/player/live/1535
 https://www.rte.ie/player/live/758
 #EXTINF:-1 tvg-id="1545" tvg-name="Gimii" tvg-logo="" group-title="RTE",Gimii
 https://www.rte.ie/player/live/1545
-#EXTINF:-1 tvg-id="729" tvg-name="Gimle Partners AS" tvg-logo="" group-title="RTE",Gimle Partners AS
-https://www.rte.ie/player/live/729
 #EXTINF:-1 tvg-id="1553" tvg-name="Gitberry AS" tvg-logo="" group-title="RTE",Gitberry AS
 https://www.rte.ie/player/live/1553
 #EXTINF:-1 tvg-id="1668" tvg-name="Glass Labs Technology Limited" tvg-logo="" group-title="RTE",Glass Labs Technology Limited
@@ -1137,7 +1141,7 @@ https://www.rte.ie/player/live/1502
 https://www.rte.ie/player/live/63
 #EXTINF:-1 tvg-id="998" tvg-name="Luna Media Group LLC" tvg-logo="" group-title="RTE",Luna Media Group LLC
 https://www.rte.ie/player/live/998
-#EXTINF:-1 tvg-id="1132" tvg-name="Lupon Media" tvg-logo="" group-title="RTE",Lupon Media
+#EXTINF:-1 tvg-id="1132" tvg-name="Lupon Media FZE" tvg-logo="" group-title="RTE",Lupon Media FZE
 https://www.rte.ie/player/live/1132
 #EXTINF:-1 tvg-id="228" tvg-name="M.D. Primis Technologies Ltd." tvg-logo="" group-title="RTE",M.D. Primis Technologies Ltd.
 https://www.rte.ie/player/live/228
@@ -1785,6 +1789,8 @@ https://www.rte.ie/player/live/1355
 https://www.rte.ie/player/live/1216
 #EXTINF:-1 tvg-id="950" tvg-name="Stream Eye OOD" tvg-logo="" group-title="RTE",Stream Eye OOD
 https://www.rte.ie/player/live/950
+#EXTINF:-1 tvg-id="1680" tvg-name="Streamads LLC" tvg-logo="" group-title="RTE",Streamads LLC
+https://www.rte.ie/player/live/1680
 #EXTINF:-1 tvg-id="1160" tvg-name="streaMonkey GmbH" tvg-logo="" group-title="RTE",streaMonkey GmbH
 https://www.rte.ie/player/live/1160
 #EXTINF:-1 tvg-id="450" tvg-name="Streamwise srl" tvg-logo="" group-title="RTE",Streamwise srl
