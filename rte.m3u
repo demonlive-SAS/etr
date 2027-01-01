@@ -19,8 +19,6 @@ https://www.rte.ie/player/live/740
 https://www.rte.ie/player/live/1497
 #EXTINF:-1 tvg-id="1362" tvg-name="9 Dots Media Ltd" tvg-logo="" group-title="RTE",9 Dots Media Ltd
 https://www.rte.ie/player/live/1362
-#EXTINF:-1 tvg-id="628" tvg-name=": Tappx" tvg-logo="" group-title="RTE",: Tappx
-https://www.rte.ie/player/live/628
 #EXTINF:-1 tvg-id="174" tvg-name="A Million Ads" tvg-logo="" group-title="RTE",A Million Ads
 https://www.rte.ie/player/live/174
 #EXTINF:-1 tvg-id="272" tvg-name="A.Mob" tvg-logo="" group-title="RTE",A.Mob
@@ -1825,6 +1823,8 @@ https://www.rte.ie/player/live/1450
 https://www.rte.ie/player/live/962
 #EXTINF:-1 tvg-id="1673" tvg-name="TapMind Technologies Private Limited" tvg-logo="" group-title="RTE",TapMind Technologies Private Limited
 https://www.rte.ie/player/live/1673
+#EXTINF:-1 tvg-id="628" tvg-name="Tappx" tvg-logo="" group-title="RTE",Tappx
+https://www.rte.ie/player/live/628
 #EXTINF:-1 tvg-id="475" tvg-name="TAPTAP Digital SL" tvg-logo="" group-title="RTE",TAPTAP Digital SL
 https://www.rte.ie/player/live/475
 #EXTINF:-1 tvg-id="1422" tvg-name="Target Better Inc" tvg-logo="" group-title="RTE",Target Better Inc
